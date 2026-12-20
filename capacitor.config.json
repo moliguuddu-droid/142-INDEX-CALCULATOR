@@ -1,0 +1,8 @@
+{
+  "appId": "com.index.calculator142",
+  "appName": "142 INDEX CALCULATOR",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
